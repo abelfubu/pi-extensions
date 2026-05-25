@@ -1,0 +1,13 @@
+{
+  "name": "pi-extensions",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {
+    "bootstrap": "npm install",
+    "build": "npm --workspaces run build"
+  }
+}
